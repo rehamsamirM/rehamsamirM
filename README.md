@@ -2,7 +2,7 @@
 
 #### DevOps & Cloud Engineer | CI/CD • Kubernetes • Infrastructure as Code
 
-> I like my deployments like my coffee: automated, smooth, and never breaking production. ☕
+> I like my deployments like my coffee: automated, smooth, and never breaking production. 
 
 I design and automate reliable delivery workflows — from containerized applications to production-ready deployments.
 
